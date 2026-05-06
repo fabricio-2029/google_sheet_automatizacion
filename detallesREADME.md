@@ -14,3 +14,13 @@ Python 3.x
 Librerías: gspread, oauth2client
 
 Google Cloud Platform (API de Sheets y Drive)
+ultimo y no me importante como usar mi respitorio 
+Clonar el repositorio.
+
+Crear una cuenta de servicio en Google Cloud Console.
+
+Descargar las credenciales y guardarlas como credentials.json en la carpeta raíz.
+
+Compartir tu planilla de Google con el mail de la cuenta de servicio.
+
+Ejecutar python bot.py.
